@@ -9,8 +9,8 @@ on:
 
 jobs:
   verify:
-    name: Build, Typecheck & Test (pve3-debian-runner)
-    runs-on: [self-hosted, Linux, X64, debian, pve3]
+    name: Build, Typecheck & Test
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
